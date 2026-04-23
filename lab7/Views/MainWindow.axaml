@@ -1,0 +1,39 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="lab7.MainWindow"
+        Title="Analiza DNA"
+        Width="600"
+        Height="450">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBlock Text="Podaj sekwencjê DNA (A, C, G, T):"
+                   FontSize="16"/>
+
+        <TextBox x:Name="InputDna"
+                 Width="500"
+                 Watermark="Np. ACGTACGTAA"/>
+
+        <StackPanel Orientation="Horizontal" Spacing="10">
+            <Button Content="Analizuj"
+                    Width="120"
+                    Click="ButtonClicked"/>
+
+            <Button Content="Wyczyœæ"
+                    Width="120"
+                    Click="ClearClicked"/>
+        </StackPanel>
+
+        <TextBlock Text="Wynik:"
+                   FontSize="16"
+                   FontWeight="Bold"/>
+
+        <TextBox x:Name="OutputBox"
+                 Width="500"
+                 Height="250"
+                 AcceptsReturn="True"
+                 TextWrapping="Wrap"
+                 IsReadOnly="True"/>
+
+    </StackPanel>
+</Window>
